@@ -7,7 +7,8 @@
 // empty line has one field. Write one count per line, in order.
 //
 // Byte scan: commas, quotes and LF are ASCII and never occur inside a
-// multi-byte UTF-8 sequence, so raw bytes are exact.
+// multi-byte UTF-8 sequence, so raw bytes are exact for any encoding
+// that keeps ASCII bytes intact (UTF-8, latin1, GBK text included).
 //
 // Grader mode (no arguments): read the only .in file in /input and
 // write /output/<same id>.out. With arguments: node main.ts in [out].
